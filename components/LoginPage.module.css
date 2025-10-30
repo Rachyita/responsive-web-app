@@ -1,0 +1,140 @@
+.bg {
+  min-height: 100vh;
+  background: #f6f7fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  /* For subtle grid/mesh pattern (see backdrop in the image) */
+  background-image: url('/login-bg.png'); /* use your background asset */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.loginCard {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 48px -20px #d0eafe;
+  display: flex;
+  align-items: stretch;
+  width: 660px;
+  max-width: 99vw;
+  min-height: 400px;
+  overflow: hidden;
+  position: relative;
+}
+
+.left {
+  flex: 1.05;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: start;
+  padding: 38px 0 32px 32px;
+  background: #fff;
+}
+.logo {
+  width: 85px;
+  margin-bottom: 24px;
+}
+.illus {
+  width: 167px;
+  margin-top: 8px;
+}
+
+.right {
+  flex: 1.5;
+  background: #fff;
+  padding: 38px 38px 32px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.heading {
+  font-size: 1.52rem;
+  font-weight: 700;
+  color: #191f25;
+  margin-bottom: 2px;
+}
+.loginTxt { color: #276be8; font-weight: 800; }
+
+.desc {
+  font-size: 0.97rem;
+  color: #67769a;
+  margin-bottom: 18px;
+}
+.inputGroup {
+  margin-bottom: 18px;
+  width: 100%;
+}
+.label {
+  font-size: 1rem;
+  color: #355685;
+  margin-bottom: 6px;
+  text-align: left;
+  font-weight: 500;
+  display: block;
+}
+.inputIconWrap {
+  display: flex;
+  align-items: center;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  background: #fafcff;
+  padding: 0 8px;
+  transition: border 0.16s;
+}
+.inputIconWrap:focus-within {
+  border: 2px solid #276be8;
+}
+.icon {
+  margin-right: 6px;
+  color: #b7c4e6;
+}
+.input {
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 10px 6px;
+  font-size: 1.06rem;
+  flex: 1;
+  color: #272b37;
+}
+.error {
+  color: #e53e3e;
+  font-size: 0.92rem;
+  margin-top: 2px;
+  text-align: left;
+}
+.forgot {
+  color: #9296ab;
+  font-size: 0.96rem;
+  margin-bottom: 13px;
+  text-align: right;
+}
+.submitBtn {
+  width: 100%;
+  background: #276be8;
+  color: #fff;
+  border: none;
+  font-size: 1.09rem;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 11px 0 12px 0;
+  box-shadow: 0 2px 14px -8px #b2cdfb;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.17s;
+}
+.submitBtn:hover { background: #194bb1; }
+
+@media (max-width: 700px) {
+  .loginCard { flex-direction: column; width: 97vw; min-height: unset;}
+  .left { padding: 24px 0 12px 14px;}
+  .right { padding: 24px 14px 16px 12px;}
+  .logo { width: 60px;}
+  .heading { font-size: 1.1rem;}
+}

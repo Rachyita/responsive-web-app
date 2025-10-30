@@ -1,0 +1,132 @@
+.header {
+  width: 100%;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 14px 24px;
+}
+.logoContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.logo {
+  height: 3rem;
+  width: 9rem;
+  object-fit: cover;
+}
+.navLinks {
+  display: flex;
+  gap: 32px;
+  flex-grow: 1;
+  justify-content: center;
+  margin: 0 32px;
+}
+.link {
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 18px;
+  text-decoration: none;
+  transition: color 0.2s;
+  font-weight: 500;
+}
+.link:hover { color: black; }
+.searchBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.searchIcon {
+  width: 1.75rem;
+  height: 1.75rem;
+}
+.signInBtn {
+  background: #1D71E3;
+  color: #fff;
+  padding: 8px 22px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 1rem;
+}
+.rightActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.mobileRightGroup {
+  display: flex;
+  align-items: center;
+  gap: 16px; 
+}
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.hamburgerIcon {
+  width: 28px;
+  height: 28px;
+  color: rgba(0, 0, 0, 0.6);
+}
+.mobileMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  padding: 18px 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  z-index: 100;
+}
+.mobileLink {
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 18px;
+  padding: 8px 28px;
+  text-decoration: none;
+}
+.mobileLink:hover { 
+  color: black; 
+}
+.mobileSignIn {
+  margin: 0 28px;
+  padding: 10px 0;
+  background: #1D71E3;
+  color: #fff;
+  border-radius: 10px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+
+@media (max-width: 1024px) {
+  .nav {
+    padding: 12px 10px;
+  }
+  .navLinks,
+  .signInBtn {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+  }
+  .mobileRightGroup {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .mobileRightGroup {
+    gap: 12px;
+  }
+}
